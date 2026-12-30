@@ -31,7 +31,7 @@
       "board_aircraft": null,
       "first_seen": "2026-12-30T20:45:03+03:30",
       "last_seen": "2026-12-30T22:38:42+03:30",
-      "gone_at": null,
+      "gone_at": "2026-12-31T02:25:21+03:30",
       "history": []
     }
   },
@@ -66,7 +66,7 @@
       "board_aircraft": null,
       "first_seen": "2026-12-30T20:45:03+03:30",
       "last_seen": "2026-12-30T22:38:42+03:30",
-      "gone_at": null,
+      "gone_at": "2026-12-31T02:25:21+03:30",
       "history": []
     }
   }
