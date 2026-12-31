@@ -1,0 +1,28 @@
+{
+  "arrivals": {
+    "IRM4569": {
+      "flight_number": "IRM4569",
+      "registration": "EP-MOH",
+      "type": null,
+      "icao24": "7335e8",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    }
+  },
+  "departures": {
+    "IRM4568": {
+      "flight_number": "IRM4568",
+      "registration": "EP-MOH",
+      "type": null,
+      "icao24": "7335e8",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    }
+  }
+}
