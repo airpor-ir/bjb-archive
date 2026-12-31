@@ -1,0 +1,3 @@
+direction,id,date,flight_number,registration,aircraft_type,icao24,tracked_from,tracked_to,sources
+arrivals,IRM4569,2026-12-30,IRM4569,EP-MOH,,7335e8,,,board THR
+departures,IRM4568,2026-12-30,IRM4568,EP-MOH,,7335e8,,,board THR
